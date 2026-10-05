@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Circuit/Scenes/EsportsCircuit_MP.unity
+    guid: db2db2abb8d803342bab38b02390a390
+  - enabled: 0
+    path: Assets/Circuit/Scenes/EsportsCircuit.unity
+    guid: a35bce34c74cc634d906eb5638fed967
+  - enabled: 0
+    path: Assets/Tyson/Scenes/TysonMultiplayer.unity
+    guid: 801cf5709fa0677408edd8cc3ea4963d
+  - enabled: 0
+    path: Assets/Tyson/Scenes/TysonTest.unity
+    guid: 10b5024d8fd0204498f2a4c902b34daa
+  m_configObjects: {}
